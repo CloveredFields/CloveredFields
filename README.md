@@ -3,39 +3,6 @@
 
 <a href="https://hits.sh/github.com/Cloveredfields/"><img alt="Hits" src="https://hits.sh/github.com/Cloveredfields.svg?label=Clovers&color=1e4022&labelColor=172f18"/></a>
 
-I'm not making this fancy rn, prob not gonna be doing that for awhile actually! I just wanna do the basics ykwim smiles..
+im redoing this later ok?
 
- <a href='https://postimg.cc/21SR0Kz2' target='_blank'><img src='https://i.postimg.cc/vZWYHJCF/Screenshot-20261030-003032.png' border='0' alt='Screenshot-20261030-003032'></a>                                                                                                                      
-
-I do skin trades & more!! You can find more info here. > [strawpage](https://skintradesandcommisons.straw.page)⠀Dont be shy.. i dont bite smiles.⠀⠀⠀
-
-
-I accpet gifts too! my favs Directorfies/wifies wato leowook saps , dessa dandy dyle cosmo waxwell dc @ cloveredfields dms are open but if u add me lemme a message request or tell me its from pt or reach out via ata/strawpage or even whisper me same goes for commissions! .
-
-
-I am happily taken!! please do not flirt w me or make weird jokes to me. I will block you. the evil to my director blushes                                                                                                                       
-                                                                                                                              
-Try NOT to C+H when im with people, that would be appreciated unless we all know you! or if you ask to sit with us, im sure we will let you in!! C+H freely if im alone!! i will prolly hide you if your covering me not permanently tho. More info [Prns!](https://pronouns.cc/@CloveredFields)
-
-my friends !!
-
-<details>
-<summary>Friends</summary>
-
-[berry](https://github.com/Tfpknockout) 
- [c.c](https://github.com/xcryingchild)
-[Yin](https://github.com/odyssial)
-
-
-
-Titles !!
-
-[Title Town's](https://github.com/title-town) Directorfies
-
-[pt-everypony](https://github.com/pt-everypony) Directorfies & airstrike duo w [berry](https://github.com/Tfpknockout) 
-
-[piddlesjet](https://github.com/piddlesjet) Directorfies & Leow0ok
-
-[ponychivements](https://github.com/ponychievements) Cuddly player
-
-[ponytown nominations](https://github.com/pony-town-nominations) directorfies
+hi hi hi color tree right now
