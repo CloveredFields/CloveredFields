@@ -10,3 +10,5 @@ I block any dteam wilbur judelow/sharpness skin etc.. anything problematic I do 
 C+H freely unless with ppl or on dni. please be mindful I have heavy selective empathy! i do no usually show alot to ppl I do not know well. 
 
 TY FOR any titles I have gotten I do not remember most accounts i was nominated on! 
+
+10 . 27 . 2026 [My amazing partner](https://github.com/evildirector)
