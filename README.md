@@ -3,6 +3,8 @@
 
 <a href="https://hits.sh/github.com/Cloveredfields/"><img alt="Hits" src="https://hits.sh/github.com/Cloveredfields.svg?label=Clovers&color=1e4022&labelColor=172f18"/></a>
 
-im redoing this later ok?
+I hide/block freely please be awaare of that! nothing personal I usually only hide if being crowded/covered.
 
-hi hi hi color tree right now
+I block any dteam wilbur judelow/sharpness skin etc.. anything problematic I do not wanna interact with!
+
+C+H freely unless with ppl or on dni.
